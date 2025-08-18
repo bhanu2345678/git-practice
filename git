@@ -1,0 +1,7 @@
+commands:
+git add - It is used to add files in tracking state
+git branch - today we are discussing about the git branch[D[D[D[D[D[D[D[D[D[D[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+git checkout - move location from branch to branchgit switch[D[D[D[D[D[D[D[D[D[D
+[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+git switch - same as git checkout
+git switch -c branch - creates new branch and checkouts to new  branch
